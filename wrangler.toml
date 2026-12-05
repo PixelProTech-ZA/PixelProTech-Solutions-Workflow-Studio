@@ -14,5 +14,5 @@ binding = "STUDIO"
 id = "f571d22bd4ba4cd28c28b820b0104ca5"
 
 [vars]
-OPENROUTER_MODEL = "google/gemma-4-31b-it:free"
+OPENROUTER_MODEL = "nvidia/nemotron-3.5-lightning:free"
 HTTP_ALLOWED_HOSTS = ""
