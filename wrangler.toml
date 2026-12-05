@@ -1,0 +1,19 @@
+name = "pixel-workflow-studio"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+# 1) Run: npx wrangler kv namespace create STUDIO
+# 2) Paste the id it prints below (uncomment). No id is invented here.
+# [[kv_namespaces]]
+# binding = "STUDIO"
+# id = "<your-kv-namespace-id>"
+
+[vars]
+OPENROUTER_MODEL = ""       # your chosen OpenRouter model id
+HTTP_ALLOWED_HOSTS = ""     # comma-separated hostnames HTTP steps may call
+# Secrets (never here): OPENROUTER_API_KEY, STUDIO_TOKEN (optional access code), CRED_<NAME> for HTTP credentials

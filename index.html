@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Workflow Studio | PixelProTech Solutions</title>
+<meta name="theme-color" content="#f3f1ea">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="edit">
+<div id="banner" role="status" hidden></div>
+<header class="top">
+  <div class="brand"><h1>PixelProTech Solutions<small>Workflow Studio</small></h1></div>
+  <div class="chips"><span id="c-store" class="chip">storage…</span><span id="c-ai" class="chip">AI…</span><span class="chip">scheduling: not configured</span></div>
+  <form id="unlock" hidden><label class="sr" for="code">Access code</label><input id="code" type="password" placeholder="Access code" autocomplete="off"><button class="primary">Unlock</button></form>
+  <nav class="tabs" aria-label="Zones"><button data-tab="list">Flows</button><button data-tab="edit" aria-current="true">Editor</button><button data-tab="insp">Inspector</button></nav>
+</header>
+<main class="grid">
+  <aside id="z-list" aria-label="Workflows and step palette">
+    <h2>Workflows</h2>
+    <div class="row"><button id="new" class="primary">New</button><button id="import">Import</button><button id="aidraft">Draft with AI</button></div>
+    <input id="file" type="file" accept="application/json" hidden>
+    <ul id="wfs"></ul>
+    <h2>Add step</h2>
+    <div id="palette" class="palette"></div>
+  </aside>
+  <section id="z-edit" aria-label="Flow editor">
+    <div class="row bar">
+      <label class="sr" for="wname">Workflow name</label><input id="wname" placeholder="Workflow name" maxlength="80">
+      <button id="save" class="primary">Save draft</button><button id="activate">Activate</button><button id="run">Run</button>
+      <button id="dup">Duplicate</button><button id="export">Export</button><button id="del" class="danger">Delete</button>
+    </div>
+    <p id="meta" class="note"></p>
+    <ul id="errors" class="errors"></ul>
+    <ol id="flow" class="flow"></ol>
+    <h2>Run history</h2>
+    <ul id="runs" class="runs"></ul>
+    <div id="runview"></div>
+  </section>
+  <aside id="z-insp" aria-label="Step inspector"><h2>Inspector</h2><div id="insp" class="note">Select a step to configure it.</div></aside>
+</main>
+<dialog id="dlg"><form method="dialog" id="dlgform"><h2 id="dlgtitle"></h2><div id="dlgbody"></div><div class="row"><button value="ok" class="primary" id="dlgok">OK</button><button value="cancel">Cancel</button></div></form></dialog>
+<footer class="foot"><span>PixelProTech Solutions (Pty) Ltd · Reg 2026/622131/07</span><span>Johannesburg · Pretoria · Centurion · Gauteng</span><a href="https://pixelprotechsolutions.co.za">pixelprotechsolutions.co.za</a><a href="mailto:pixelprotechsolutions@proton.me">pixelprotechsolutions@proton.me</a><a href="tel:+270651971461">065 197 1461</a></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
